@@ -5,7 +5,7 @@ import react from '@vitejs/plugin-react';
 // set base to '/<your-repo-name>/'. Otherwise leave as '/'.
 export default defineConfig({
   plugins: [react()],
-  base: '/',
+  base: '/Portfolio-02/',
   build: {
     target: 'es2019',
     sourcemap: false,
